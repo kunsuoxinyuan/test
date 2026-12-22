@@ -1,0 +1,17 @@
+{
+  "model": "hy4",
+  "choices": [
+    {
+      "message": {
+        "role": "assistant",
+        "content": "这是 Day 2 的解析测试，模拟一段较长的模型输出。"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 20,
+    "completion_tokens": 15,
+    "total_tokens": 35
+  }
+}
