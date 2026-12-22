@@ -1,0 +1,12 @@
+{
+  "model": "hy4",
+  "choices": [
+    {
+      "message": {
+        "role": "assistant",
+        "content": "你好，这是 Day 1 的测试回答。"
+      },
+      "finish_reason": "stop"
+    }
+  ]
+}
