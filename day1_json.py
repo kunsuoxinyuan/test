@@ -16,8 +16,9 @@ def main():
 
     #遍历列表
     for item in  data.get("choices",[]):
-        print("finnish_reason",item.get("finish_reason"))
+        print("finish_reason",item.get("finish_reason"))
 
-    if __name__ == "__main__" :
-         main()
+
+if __name__ == "__main__" :
+    main()
 
